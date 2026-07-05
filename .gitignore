@@ -1,0 +1,21 @@
+# Archivos de R
+.RData
+.RDataTmp
+.Rhistory
+
+# Word
+*.docx
+
+# Temporales
+~$*
+
+# Imágenes
+*.png
+*.jpg
+*.jpeg
+
+# ZIP
+*.zip
+
+# Carpeta de resultados
+SalazarGisberthAlexandraGMM/
